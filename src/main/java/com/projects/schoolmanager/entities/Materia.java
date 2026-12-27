@@ -91,12 +91,12 @@ public class Materia {
         this.alunoMateriaTurmaSet = alunoMateriaTurmaSet;
     }
 
-    public void adicionarTurmas(Turma turma) {
+    public void adicionarTurma(Turma turma) {
         turmas.add(turma);
         turma.getMaterias().add(this);
     }
 
-    public void removerTurmas(Turma turma) {
+    public void removerTurma(Turma turma) {
         turmas.remove(turma);
         turma.getMaterias().remove(this);
     }
