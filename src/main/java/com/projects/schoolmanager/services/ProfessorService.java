@@ -118,15 +118,9 @@ public class ProfessorService {
     }
 
     @Transactional
-    public void adicionarTurma(Professor professor, Turma turma) {
+    public void adicionarTurma(UUID professorId, Turma turma) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(professorId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -148,15 +142,9 @@ public class ProfessorService {
     }
 
     @Transactional
-    public void removerTurma(Professor professor, Turma turma) {
+    public void removerTurma(UUID professorId, Turma turma) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(professorId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -165,15 +153,9 @@ public class ProfessorService {
 
     }
 
-    public double descontoVA(Professor professor) {
+    public double descontoVA(UUID id) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -188,15 +170,9 @@ public class ProfessorService {
 
     }
 
-    public double descontoVT(Professor professor) {
+    public double descontoVT(UUID id) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -211,15 +187,9 @@ public class ProfessorService {
 
     }
 
-    public double bonusIndicacao(Professor professor, int quantidadeIndicacoes) {
+    public double bonusIndicacao(UUID id, int quantidadeIndicacoes) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -234,15 +204,9 @@ public class ProfessorService {
 
     }
 
-    public double salarioComDescontos(Professor professor) {
+    public double salarioComDescontos(UUID id) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -257,15 +221,9 @@ public class ProfessorService {
 
     }
 
-    public double valorPorHora(Professor professor) {
+    public double valorPorHora(UUID id) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -286,15 +244,9 @@ public class ProfessorService {
 
     }
 
-    public double bonusSubstituto(Professor professor, int diasComoSubstituto) {
+    public double bonusSubstituto(UUID id, int diasComoSubstituto) {
 
-        if (professor == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Professor' se encontra nulo"
-            );
-        }
-
-        Professor professorExistente = professorRepository.findById(professor.getId()).
+        Professor professorExistente = professorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));

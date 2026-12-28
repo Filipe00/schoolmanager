@@ -78,15 +78,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void adicionarAluno(Turma turma, Aluno aluno) {
+    public void adicionarAluno(UUID turmaId, Aluno aluno) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -126,15 +120,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void removerAluno(Turma turma, Aluno aluno) {
+    public void removerAluno(UUID turmaId, Aluno aluno) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -150,15 +138,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void adicionarProfessor(Turma turma, Professor professor) {
+    public void adicionarProfessor(UUID turmaId, Professor professor) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -210,15 +192,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void removerProfessor(Turma turma, Professor professor) {
+    public void removerProfessor(UUID turmaId, Professor professor) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -234,15 +210,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void adicionarMateria(Turma turma, Materia materia) {
+    public void adicionarMateria(UUID turmaId, Materia materia) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -288,15 +258,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void removerMateria(Turma turma, Materia materia) {
+    public void removerMateria(UUID turmaId, Materia materia) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -312,15 +276,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void adicionarAlunoMateriaTurma(Turma turma, AlunoMateriaTurma alunoMateriaTurma) {
+    public void adicionarAlunoMateriaTurma(UUID turmaId, AlunoMateriaTurma alunoMateriaTurma) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -362,15 +320,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public void removerAlunoMateriaTurma(Turma turma, AlunoMateriaTurma alunoMateriaTurma) {
+    public void removerAlunoMateriaTurma(UUID turmaId, AlunoMateriaTurma alunoMateriaTurma) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(turmaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -386,15 +338,9 @@ public class TurmaService {
     }
 
     @Transactional
-    public List<String> analiseDeAprovacaoPorTurma(Turma turma) {
+    public List<String> analiseDeAprovacaoPorTurma(UUID id) {
 
-        if (turma == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Turma' se encontra nulo"
-            );
-        }
-
-        Turma turmaExistente = turmaRepository.findById(turma.getId()).
+        Turma turmaExistente = turmaRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));

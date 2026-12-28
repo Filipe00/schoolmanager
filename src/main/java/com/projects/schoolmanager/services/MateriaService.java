@@ -106,15 +106,9 @@ public class MateriaService {
     }
 
     @Transactional
-    public void adicionarTurma(Materia materia, Turma turma) {
+    public void adicionarTurma(UUID materiaId, Turma turma) {
 
-        if (materia == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Materia' se encontra nulo"
-            );
-        }
-
-        Materia materiaExistente = materiaRepository.findById(materia.getId()).
+        Materia materiaExistente = materiaRepository.findById(materiaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -136,15 +130,9 @@ public class MateriaService {
     }
 
     @Transactional
-    public void removerTurma(Materia materia, Turma turma) {
+    public void removerTurma(UUID materiaId, Turma turma) {
 
-        if (materia == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Materia' se encontra nulo"
-            );
-        }
-
-        Materia materiaExistente = materiaRepository.findById(materia.getId()).
+        Materia materiaExistente = materiaRepository.findById(materiaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -160,15 +148,9 @@ public class MateriaService {
     }
 
     @Transactional
-    public void adicionarProfessor(Materia materia, Professor professor) {
+    public void adicionarProfessor(UUID materiaId, Professor professor) {
 
-        if (materia == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Materia' se encontra nulo"
-            );
-        }
-
-        Materia materiaExistente = materiaRepository.findById(materia.getId()).
+        Materia materiaExistente = materiaRepository.findById(materiaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -220,15 +202,9 @@ public class MateriaService {
     }
 
     @Transactional
-    public void removerProfessor(Materia materia, Professor professor) {
+    public void removerProfessor(UUID materiaId, Professor professor) {
 
-        if (materia == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Materia' se encontra nulo"
-            );
-        }
-
-        Materia materiaExistente = materiaRepository.findById(materia.getId()).
+        Materia materiaExistente = materiaRepository.findById(materiaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -244,15 +220,9 @@ public class MateriaService {
     }
 
     @Transactional
-    public void adicionarAlunoMateriaTurma(Materia materia, AlunoMateriaTurma alunoMateriaTurma) {
+    public void adicionarAlunoMateriaTurma(UUID materiaId, AlunoMateriaTurma alunoMateriaTurma) {
 
-        if (materia == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Materia' se encontra nulo"
-            );
-        }
-
-        Materia materiaExistente = materiaRepository.findById(materia.getId()).
+        Materia materiaExistente = materiaRepository.findById(materiaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -293,15 +263,9 @@ public class MateriaService {
     }
 
     @Transactional
-    public void removerAlunoMateriaTurma(Materia materia, AlunoMateriaTurma alunoMateriaTurma) {
+    public void removerAlunoMateriaTurma(UUID materiaId, AlunoMateriaTurma alunoMateriaTurma) {
 
-        if (materia == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Materia' se encontra nulo"
-            );
-        }
-
-        Materia materiaExistente = materiaRepository.findById(materia.getId()).
+        Materia materiaExistente = materiaRepository.findById(materiaId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -317,15 +281,9 @@ public class MateriaService {
     }
 
     @Transactional
-    public List<String> analiseDeAprovacaoPorMateria(Materia materia) {
+    public List<String> analiseDeAprovacaoPorMateria(UUID id) {
 
-        if (materia == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Materia' se encontra nulo"
-            );
-        }
-
-        Materia materiaExistente = materiaRepository.findById(materia.getId()).
+        Materia materiaExistente = materiaRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));

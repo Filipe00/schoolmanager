@@ -1,5 +1,6 @@
 package com.projects.schoolmanager.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 
 import java.time.LocalDate;
@@ -11,6 +12,7 @@ import java.util.UUID;
 @Table(name = "TB_PROFESSOR")
 public class Professor extends Funcionario{
 
+    @JsonIgnore
     @ManyToMany
     private Set<Turma> turmas = new HashSet<>();
 

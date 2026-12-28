@@ -1,5 +1,6 @@
 package com.projects.schoolmanager.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.projects.schoolmanager.entities.enums.StatusMatricula;
 import jakarta.persistence.*;
 
@@ -30,6 +31,7 @@ public class Aluno {
     @JoinColumn(name = "turma_id")
     private Turma turma;
 
+    @JsonIgnore
     @OneToMany(mappedBy = "aluno")
     private Set<AlunoMateriaTurma> alunoMateriaTurmaSet = new HashSet<>();
 

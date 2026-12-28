@@ -117,15 +117,9 @@ public class ZeladorService {
 
     }
 
-    public double descontoVA(Zelador zelador) {
+    public double descontoVA(UUID id) {
 
-        if (zelador == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Zelador' se encontra nulo"
-            );
-        }
-
-        Zelador zeladorExistente = zeladorRepository.findById(zelador.getId()).
+        Zelador zeladorExistente = zeladorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -140,15 +134,9 @@ public class ZeladorService {
 
     }
 
-    public double descontoVT(Zelador zelador) {
+    public double descontoVT(UUID id) {
 
-        if (zelador == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Zelador' se encontra nulo"
-            );
-        }
-
-        Zelador zeladorExistente = zeladorRepository.findById(zelador.getId()).
+        Zelador zeladorExistente = zeladorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -163,15 +151,9 @@ public class ZeladorService {
 
     }
 
-    public double bonusIndicacao(Zelador zelador, int quantidadeIndicacoes) {
+    public double bonusIndicacao(UUID id, int quantidadeIndicacoes) {
 
-        if (zelador == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Zelador' se encontra nulo"
-            );
-        }
-
-        Zelador zeladorExistente = zeladorRepository.findById(zelador.getId()).
+        Zelador zeladorExistente = zeladorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -186,15 +168,9 @@ public class ZeladorService {
 
     }
 
-    public double salarioComDescontos(Zelador zelador) {
+    public double salarioComDescontos(UUID id) {
 
-        if (zelador == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Zelador' se encontra nulo"
-            );
-        }
-
-        Zelador zeladorExistente = zeladorRepository.findById(zelador.getId()).
+        Zelador zeladorExistente = zeladorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -209,15 +185,9 @@ public class ZeladorService {
 
     }
 
-    public double valorPorHora(Zelador zelador) {
+    public double valorPorHora(UUID id) {
 
-        if (zelador == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Zelador' se encontra nulo"
-            );
-        }
-
-        Zelador zeladorExistente = zeladorRepository.findById(zelador.getId()).
+        Zelador zeladorExistente = zeladorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -238,15 +208,9 @@ public class ZeladorService {
 
     }
 
-    public double salarioComInsalubridade(Zelador zelador) {
+    public double salarioComInsalubridade(UUID id) {
 
-        if (zelador == null) {
-            throw new IllegalArgumentException(
-                    "O objeto 'Zelador' se encontra nulo"
-            );
-        }
-
-        Zelador zeladorExistente = zeladorRepository.findById(zelador.getId()).
+        Zelador zeladorExistente = zeladorRepository.findById(id).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));

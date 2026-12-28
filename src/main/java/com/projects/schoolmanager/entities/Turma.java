@@ -1,5 +1,6 @@
 package com.projects.schoolmanager.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 
 import java.util.*;
@@ -15,15 +16,19 @@ public class Turma {
     private String nome;
     private boolean ativada;
 
+    @JsonIgnore
     @OneToMany(mappedBy = "turma")
     private Set<Aluno> alunos = new HashSet<>();
 
+    @JsonIgnore
     @ManyToMany(mappedBy = "turmas")
     private Set<Professor> professores = new HashSet<>();
 
+    @JsonIgnore
     @ManyToMany(mappedBy = "turmas")
     private Set<Materia> materias = new HashSet<>();
 
+    @JsonIgnore
     @OneToMany(mappedBy = "turma")
     private Set<AlunoMateriaTurma> alunoMateriaTurmaSet = new HashSet<>();
 

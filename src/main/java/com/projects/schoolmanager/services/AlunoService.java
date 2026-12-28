@@ -100,15 +100,9 @@ public class AlunoService {
     }
 
     @Transactional
-    public void adicionarAlunoMateriaTurma(Aluno aluno, AlunoMateriaTurma alunoMateriaTurma) {
+    public void adicionarAlunoMateriaTurma(UUID alunoId, AlunoMateriaTurma alunoMateriaTurma) {
 
-        if (aluno == null) {
-            throw new NullPointerException(
-                    "O objeto 'Aluno' se encontra nulo"
-            );
-        }
-
-        Aluno alunoExistente = alunoRepository.findById(aluno.getId()).
+        Aluno alunoExistente = alunoRepository.findById(alunoId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));
@@ -149,15 +143,9 @@ public class AlunoService {
     }
 
     @Transactional
-    public void removerAlunoMateriaTurma(Aluno aluno, AlunoMateriaTurma alunoMateriaTurma) {
+    public void removerAlunoMateriaTurma(UUID alunoId, AlunoMateriaTurma alunoMateriaTurma) {
 
-        if (aluno == null) {
-            throw new NullPointerException(
-                    "O objeto 'Aluno' se encontra nulo"
-            );
-        }
-
-        Aluno alunoExistente = alunoRepository.findById(aluno.getId()).
+        Aluno alunoExistente = alunoRepository.findById(alunoId).
                 orElseThrow(() -> new RuntimeException(
                         "Este objeto não foi encontrado."
                 ));

@@ -98,16 +98,10 @@ public class AlunoMateriaTurmaService {
     }
 
     @Transactional
-    public String analiseDeAprovacaoIndividual(AlunoMateriaTurma alunoMateriaTurma) {
-
-        if (alunoMateriaTurma == null) {
-            throw new IllegalArgumentException(
-                    "Este objeto se encontra nulo."
-            );
-        }
+    public String analiseDeAprovacaoIndividual(UUID id) {
 
         AlunoMateriaTurma alunoMateriaTurmaExistente =
-                alunoMateriaTurmaRepository.findById(alunoMateriaTurma.getId()).
+                alunoMateriaTurmaRepository.findById(id).
                         orElseThrow(() -> new RuntimeException(
                                 "Este objeto não foi encontrado"
                         ));
